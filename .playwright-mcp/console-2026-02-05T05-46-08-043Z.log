@@ -1,0 +1,158 @@
+[      52ms] [WARNING] [Vue warn]: Failed to resolve component: TresPerspectiveCamera
+If this is a native custom element, make sure to exclude it from component resolution via compilerOptions.isCustomElement. 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-PLJPUTMH.js?v=bc9ce3a5:2200
+[      53ms] [WARNING] [Vue warn]: Failed to resolve component: TresAmbientLight
+If this is a native custom element, make sure to exclude it from component resolution via compilerOptions.isCustomElement. 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-PLJPUTMH.js?v=bc9ce3a5:2200
+[      54ms] [WARNING] [Vue warn]: Failed to resolve component: TresDirectionalLight
+If this is a native custom element, make sure to exclude it from component resolution via compilerOptions.isCustomElement. 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-PLJPUTMH.js?v=bc9ce3a5:2200
+[      56ms] [WARNING] [Vue warn]: Failed to resolve component: TresPlaneGeometry
+If this is a native custom element, make sure to exclude it from component resolution via compilerOptions.isCustomElement. 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-PLJPUTMH.js?v=bc9ce3a5:2200
+[      58ms] [WARNING] [Vue warn]: Failed to resolve component: TresMeshStandardMaterial
+If this is a native custom element, make sure to exclude it from component resolution via compilerOptions.isCustomElement. 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-PLJPUTMH.js?v=bc9ce3a5:2200
+[      59ms] [WARNING] [Vue warn]: Failed to resolve component: TresMesh
+If this is a native custom element, make sure to exclude it from component resolution via compilerOptions.isCustomElement. 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-PLJPUTMH.js?v=bc9ce3a5:2200
+[      61ms] [WARNING] [Vue warn]: Failed to resolve component: TresGridHelper
+If this is a native custom element, make sure to exclude it from component resolution via compilerOptions.isCustomElement. 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-PLJPUTMH.js?v=bc9ce3a5:2200
+[      87ms] [WARNING] [Vue warn]: provide() can only be used inside setup(). @ http://localhost:5173/node_modules/.vite/deps/chunk-PLJPUTMH.js?v=bc9ce3a5:2200
+[      91ms] [WARNING] [Vue warn]: Unhandled error during execution of mounted hook 
+  at <TresCanvas clear-color="#0f172a" shadows="" alpha=""  ... > 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-PLJPUTMH.js?v=bc9ce3a5:2200
+[      93ms] [WARNING] [Vue warn]: Unhandled error during execution of component update 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-PLJPUTMH.js?v=bc9ce3a5:2200
+[      94ms] TypeError: Cannot assign to read only property 'position' of object '#<GridHelper>'
+    at l (http://localhost:5173/node_modules/.vite/deps/chunk-DNN3BTYI.js?v=bc9ce3a5:32680:379)
+    at mountElement (http://localhost:5173/node_modules/.vite/deps/chunk-PLJPUTMH.js?v=bc9ce3a5:7761:11)
+    at processElement (http://localhost:5173/node_modules/.vite/deps/chunk-PLJPUTMH.js?v=bc9ce3a5:7698:7)
+    at patch (http://localhost:5173/node_modules/.vite/deps/chunk-PLJPUTMH.js?v=bc9ce3a5:7556:11)
+    at mountChildren (http://localhost:5173/node_modules/.vite/deps/chunk-PLJPUTMH.js?v=bc9ce3a5:7820:7)
+    at processFragment (http://localhost:5173/node_modules/.vite/deps/chunk-PLJPUTMH.js?v=bc9ce3a5:8002:7)
+    at patch (http://localhost:5173/node_modules/.vite/deps/chunk-PLJPUTMH.js?v=bc9ce3a5:7542:9)
+    at ReactiveEffect.componentUpdateFn [as fn] (http://localhost:5173/node_modules/.vite/deps/chunk-PLJPUTMH.js?v=bc9ce3a5:8218:11)
+    at ReactiveEffect.run (http://localhost:5173/node_modules/.vite/deps/chunk-PLJPUTMH.js?v=bc9ce3a5:511:19)
+    at setupRenderEffect (http://localhost:5173/node_modules/.vite/deps/chunk-PLJPUTMH.js?v=bc9ce3a5:8346:5)
+[     119ms] TypeError: Cannot assign to read only property 'position' of object '#<GridHelper>'
+    at l (http://localhost:5173/node_modules/.vite/deps/chunk-DNN3BTYI.js?v=bc9ce3a5:32680:379)
+    at mountElement (http://localhost:5173/node_modules/.vite/deps/chunk-PLJPUTMH.js?v=bc9ce3a5:7761:11)
+    at processElement (http://localhost:5173/node_modules/.vite/deps/chunk-PLJPUTMH.js?v=bc9ce3a5:7698:7)
+    at patch (http://localhost:5173/node_modules/.vite/deps/chunk-PLJPUTMH.js?v=bc9ce3a5:7556:11)
+    at mountChildren (http://localhost:5173/node_modules/.vite/deps/chunk-PLJPUTMH.js?v=bc9ce3a5:7820:7)
+    at processFragment (http://localhost:5173/node_modules/.vite/deps/chunk-PLJPUTMH.js?v=bc9ce3a5:8002:7)
+    at patch (http://localhost:5173/node_modules/.vite/deps/chunk-PLJPUTMH.js?v=bc9ce3a5:7542:9)
+    at ReactiveEffect.componentUpdateFn [as fn] (http://localhost:5173/node_modules/.vite/deps/chunk-PLJPUTMH.js?v=bc9ce3a5:8218:11)
+    at ReactiveEffect.run (http://localhost:5173/node_modules/.vite/deps/chunk-PLJPUTMH.js?v=bc9ce3a5:511:19)
+    at ReactiveEffect.runIfDirty (http://localhost:5173/node_modules/.vite/deps/chunk-PLJPUTMH.js?v=bc9ce3a5:549:12)
+[   38112ms] [WARNING] [Vue warn]: Failed to resolve component: TresPerspectiveCamera
+If this is a native custom element, make sure to exclude it from component resolution via compilerOptions.isCustomElement. 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-MYEHH3VS.js?v=70668030:2194
+[   38113ms] [WARNING] [Vue warn]: Failed to resolve component: TresAmbientLight
+If this is a native custom element, make sure to exclude it from component resolution via compilerOptions.isCustomElement. 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-MYEHH3VS.js?v=70668030:2194
+[   38113ms] [WARNING] [Vue warn]: Failed to resolve component: TresDirectionalLight
+If this is a native custom element, make sure to exclude it from component resolution via compilerOptions.isCustomElement. 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-MYEHH3VS.js?v=70668030:2194
+[   38114ms] [WARNING] [Vue warn]: Failed to resolve component: TresPlaneGeometry
+If this is a native custom element, make sure to exclude it from component resolution via compilerOptions.isCustomElement. 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-MYEHH3VS.js?v=70668030:2194
+[   38114ms] [WARNING] [Vue warn]: Failed to resolve component: TresMeshStandardMaterial
+If this is a native custom element, make sure to exclude it from component resolution via compilerOptions.isCustomElement. 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-MYEHH3VS.js?v=70668030:2194
+[   38115ms] [WARNING] [Vue warn]: Failed to resolve component: TresMesh
+If this is a native custom element, make sure to exclude it from component resolution via compilerOptions.isCustomElement. 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-MYEHH3VS.js?v=70668030:2194
+[   38115ms] [WARNING] [Vue warn]: Failed to resolve component: TresGridHelper
+If this is a native custom element, make sure to exclude it from component resolution via compilerOptions.isCustomElement. 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-MYEHH3VS.js?v=70668030:2194
+[   38155ms] [WARNING] [Vue warn]: provide() can only be used inside setup(). @ http://localhost:5173/node_modules/.vite/deps/chunk-MYEHH3VS.js?v=70668030:2194
+[   38162ms] [WARNING] [Vue warn]: Unhandled error during execution of mounted hook 
+  at <TresCanvas clear-color="#0f172a" shadows="" alpha=""  ... > 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-MYEHH3VS.js?v=70668030:2194
+[   38164ms] [WARNING] [Vue warn]: Unhandled error during execution of component update 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-MYEHH3VS.js?v=70668030:2194
+[   38165ms] TypeError: Cannot assign to read only property 'position' of object '#<GridHelper>'
+    at l (http://localhost:5173/node_modules/.vite/deps/chunk-2DJUS42G.js?v=70668030:2127:379)
+    at mountElement (http://localhost:5173/node_modules/.vite/deps/chunk-MYEHH3VS.js?v=70668030:7755:11)
+    at processElement (http://localhost:5173/node_modules/.vite/deps/chunk-MYEHH3VS.js?v=70668030:7692:7)
+    at patch (http://localhost:5173/node_modules/.vite/deps/chunk-MYEHH3VS.js?v=70668030:7550:11)
+    at mountChildren (http://localhost:5173/node_modules/.vite/deps/chunk-MYEHH3VS.js?v=70668030:7814:7)
+    at processFragment (http://localhost:5173/node_modules/.vite/deps/chunk-MYEHH3VS.js?v=70668030:7996:7)
+    at patch (http://localhost:5173/node_modules/.vite/deps/chunk-MYEHH3VS.js?v=70668030:7536:9)
+    at ReactiveEffect.componentUpdateFn [as fn] (http://localhost:5173/node_modules/.vite/deps/chunk-MYEHH3VS.js?v=70668030:8212:11)
+    at ReactiveEffect.run (http://localhost:5173/node_modules/.vite/deps/chunk-MYEHH3VS.js?v=70668030:505:19)
+    at setupRenderEffect (http://localhost:5173/node_modules/.vite/deps/chunk-MYEHH3VS.js?v=70668030:8340:5)
+[   38168ms] TypeError: Cannot assign to read only property 'position' of object '#<GridHelper>'
+    at l (http://localhost:5173/node_modules/.vite/deps/chunk-2DJUS42G.js?v=70668030:2127:379)
+    at mountElement (http://localhost:5173/node_modules/.vite/deps/chunk-MYEHH3VS.js?v=70668030:7755:11)
+    at processElement (http://localhost:5173/node_modules/.vite/deps/chunk-MYEHH3VS.js?v=70668030:7692:7)
+    at patch (http://localhost:5173/node_modules/.vite/deps/chunk-MYEHH3VS.js?v=70668030:7550:11)
+    at mountChildren (http://localhost:5173/node_modules/.vite/deps/chunk-MYEHH3VS.js?v=70668030:7814:7)
+    at processFragment (http://localhost:5173/node_modules/.vite/deps/chunk-MYEHH3VS.js?v=70668030:7996:7)
+    at patch (http://localhost:5173/node_modules/.vite/deps/chunk-MYEHH3VS.js?v=70668030:7536:9)
+    at ReactiveEffect.componentUpdateFn [as fn] (http://localhost:5173/node_modules/.vite/deps/chunk-MYEHH3VS.js?v=70668030:8212:11)
+    at ReactiveEffect.run (http://localhost:5173/node_modules/.vite/deps/chunk-MYEHH3VS.js?v=70668030:505:19)
+    at ReactiveEffect.runIfDirty (http://localhost:5173/node_modules/.vite/deps/chunk-MYEHH3VS.js?v=70668030:543:12)
+[   38315ms] [WARNING] [Vue warn]: Failed to resolve component: TresPerspectiveCamera
+If this is a native custom element, make sure to exclude it from component resolution via compilerOptions.isCustomElement. 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-MYEHH3VS.js?v=70668030:2194
+[   38316ms] [WARNING] [Vue warn]: Failed to resolve component: TresAmbientLight
+If this is a native custom element, make sure to exclude it from component resolution via compilerOptions.isCustomElement. 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-MYEHH3VS.js?v=70668030:2194
+[   38317ms] [WARNING] [Vue warn]: Failed to resolve component: TresDirectionalLight
+If this is a native custom element, make sure to exclude it from component resolution via compilerOptions.isCustomElement. 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-MYEHH3VS.js?v=70668030:2194
+[   38318ms] [WARNING] [Vue warn]: Failed to resolve component: TresPlaneGeometry
+If this is a native custom element, make sure to exclude it from component resolution via compilerOptions.isCustomElement. 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-MYEHH3VS.js?v=70668030:2194
+[   38318ms] [WARNING] [Vue warn]: Failed to resolve component: TresMeshStandardMaterial
+If this is a native custom element, make sure to exclude it from component resolution via compilerOptions.isCustomElement. 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-MYEHH3VS.js?v=70668030:2194
+[   38318ms] [WARNING] [Vue warn]: Failed to resolve component: TresMesh
+If this is a native custom element, make sure to exclude it from component resolution via compilerOptions.isCustomElement. 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-MYEHH3VS.js?v=70668030:2194
+[   38672ms] TypeError: Cannot read properties of undefined (reading 'worldCamProjPosition')
+    at http://localhost:5173/node_modules/.vite/deps/@tresjs_cientos.js?v=70668030:18017:50
+    at http://localhost:5173/node_modules/.vite/deps/chunk-2DJUS42G.js?v=70668030:1376:45
+    at Set.forEach (<anonymous>)
+    at Object.trigger (http://localhost:5173/node_modules/.vite/deps/chunk-2DJUS42G.js?v=70668030:1376:30)
+    at E (http://localhost:5173/node_modules/.vite/deps/chunk-2DJUS42G.js?v=70668030:1437:18)
+[   48634ms] [WARNING] [Vue warn]: Failed to resolve component: TresPerspectiveCamera
+If this is a native custom element, make sure to exclude it from component resolution via compilerOptions.isCustomElement. 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-MYEHH3VS.js?v=70668030:2194
+[   48634ms] [WARNING] [Vue warn]: Failed to resolve component: TresAmbientLight
+If this is a native custom element, make sure to exclude it from component resolution via compilerOptions.isCustomElement. 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-MYEHH3VS.js?v=70668030:2194
+[   48635ms] [WARNING] [Vue warn]: Failed to resolve component: TresDirectionalLight
+If this is a native custom element, make sure to exclude it from component resolution via compilerOptions.isCustomElement. 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-MYEHH3VS.js?v=70668030:2194
+[   48636ms] [WARNING] [Vue warn]: Failed to resolve component: TresPlaneGeometry
+If this is a native custom element, make sure to exclude it from component resolution via compilerOptions.isCustomElement. 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-MYEHH3VS.js?v=70668030:2194
+[   48636ms] [WARNING] [Vue warn]: Failed to resolve component: TresMeshStandardMaterial
+If this is a native custom element, make sure to exclude it from component resolution via compilerOptions.isCustomElement. 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-MYEHH3VS.js?v=70668030:2194
+[   48637ms] [WARNING] [Vue warn]: Failed to resolve component: TresMesh
+If this is a native custom element, make sure to exclude it from component resolution via compilerOptions.isCustomElement. 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-MYEHH3VS.js?v=70668030:2194
+[   50360ms] [WARNING] [Vue warn]: Failed to resolve component: TresPerspectiveCamera
+If this is a native custom element, make sure to exclude it from component resolution via compilerOptions.isCustomElement. 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-MYEHH3VS.js?v=70668030:2194
+[   50361ms] [WARNING] [Vue warn]: Failed to resolve component: TresAmbientLight
+If this is a native custom element, make sure to exclude it from component resolution via compilerOptions.isCustomElement. 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-MYEHH3VS.js?v=70668030:2194
+[   50361ms] [WARNING] [Vue warn]: Failed to resolve component: TresDirectionalLight
+If this is a native custom element, make sure to exclude it from component resolution via compilerOptions.isCustomElement. 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-MYEHH3VS.js?v=70668030:2194
+[   50362ms] [WARNING] [Vue warn]: Failed to resolve component: TresPlaneGeometry
+If this is a native custom element, make sure to exclude it from component resolution via compilerOptions.isCustomElement. 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-MYEHH3VS.js?v=70668030:2194
+[   50362ms] [WARNING] [Vue warn]: Failed to resolve component: TresMeshStandardMaterial
+If this is a native custom element, make sure to exclude it from component resolution via compilerOptions.isCustomElement. 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-MYEHH3VS.js?v=70668030:2194
+[   50363ms] [WARNING] [Vue warn]: Failed to resolve component: TresMesh
+If this is a native custom element, make sure to exclude it from component resolution via compilerOptions.isCustomElement. 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-MYEHH3VS.js?v=70668030:2194

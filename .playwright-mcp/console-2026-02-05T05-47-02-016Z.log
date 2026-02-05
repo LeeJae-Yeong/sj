@@ -1,0 +1,96 @@
+[      36ms] [WARNING] [Vue warn]: Failed to resolve component: TresPerspectiveCamera
+If this is a native custom element, make sure to exclude it from component resolution via compilerOptions.isCustomElement. 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-MYEHH3VS.js?v=70668030:2194
+[      36ms] [WARNING] [Vue warn]: Failed to resolve component: TresAmbientLight
+If this is a native custom element, make sure to exclude it from component resolution via compilerOptions.isCustomElement. 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-MYEHH3VS.js?v=70668030:2194
+[      37ms] [WARNING] [Vue warn]: Failed to resolve component: TresDirectionalLight
+If this is a native custom element, make sure to exclude it from component resolution via compilerOptions.isCustomElement. 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-MYEHH3VS.js?v=70668030:2194
+[      37ms] [WARNING] [Vue warn]: Failed to resolve component: TresPlaneGeometry
+If this is a native custom element, make sure to exclude it from component resolution via compilerOptions.isCustomElement. 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-MYEHH3VS.js?v=70668030:2194
+[      38ms] [WARNING] [Vue warn]: Failed to resolve component: TresMeshStandardMaterial
+If this is a native custom element, make sure to exclude it from component resolution via compilerOptions.isCustomElement. 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-MYEHH3VS.js?v=70668030:2194
+[      38ms] [WARNING] [Vue warn]: Failed to resolve component: TresMesh
+If this is a native custom element, make sure to exclude it from component resolution via compilerOptions.isCustomElement. 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-MYEHH3VS.js?v=70668030:2194
+[      61ms] [WARNING] [Vue warn]: provide() can only be used inside setup(). @ http://localhost:5173/node_modules/.vite/deps/chunk-MYEHH3VS.js?v=70668030:2194
+[     174ms] [WARNING] [Vue warn]: onUnmounted is called when there is no active component instance to be associated with. Lifecycle injection APIs can only be used during execution of setup(). If you are using async setup(), make sure to register lifecycle hooks before the first await statement. @ http://localhost:5173/node_modules/.vite/deps/chunk-MYEHH3VS.js?v=70668030:2194
+[   20628ms] [WARNING] [Vue warn]: Failed to resolve component: TresPerspectiveCamera
+If this is a native custom element, make sure to exclude it from component resolution via compilerOptions.isCustomElement. 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-MYEHH3VS.js?v=70668030:2194
+[   20629ms] [WARNING] [Vue warn]: Failed to resolve component: TresAmbientLight
+If this is a native custom element, make sure to exclude it from component resolution via compilerOptions.isCustomElement. 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-MYEHH3VS.js?v=70668030:2194
+[   20629ms] [WARNING] [Vue warn]: Failed to resolve component: TresDirectionalLight
+If this is a native custom element, make sure to exclude it from component resolution via compilerOptions.isCustomElement. 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-MYEHH3VS.js?v=70668030:2194
+[   20629ms] [WARNING] [Vue warn]: Failed to resolve component: TresPlaneGeometry
+If this is a native custom element, make sure to exclude it from component resolution via compilerOptions.isCustomElement. 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-MYEHH3VS.js?v=70668030:2194
+[   20630ms] [WARNING] [Vue warn]: Failed to resolve component: TresMeshStandardMaterial
+If this is a native custom element, make sure to exclude it from component resolution via compilerOptions.isCustomElement. 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-MYEHH3VS.js?v=70668030:2194
+[   20630ms] [WARNING] [Vue warn]: Failed to resolve component: TresMesh
+If this is a native custom element, make sure to exclude it from component resolution via compilerOptions.isCustomElement. 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-MYEHH3VS.js?v=70668030:2194
+[   25394ms] [WARNING] [Vue warn]: Failed to resolve component: TresPerspectiveCamera
+If this is a native custom element, make sure to exclude it from component resolution via compilerOptions.isCustomElement. 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-MYEHH3VS.js?v=70668030:2194
+[   25395ms] [WARNING] [Vue warn]: Failed to resolve component: TresAmbientLight
+If this is a native custom element, make sure to exclude it from component resolution via compilerOptions.isCustomElement. 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-MYEHH3VS.js?v=70668030:2194
+[   25395ms] [WARNING] [Vue warn]: Failed to resolve component: TresDirectionalLight
+If this is a native custom element, make sure to exclude it from component resolution via compilerOptions.isCustomElement. 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-MYEHH3VS.js?v=70668030:2194
+[   25396ms] [WARNING] [Vue warn]: Failed to resolve component: TresPlaneGeometry
+If this is a native custom element, make sure to exclude it from component resolution via compilerOptions.isCustomElement. 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-MYEHH3VS.js?v=70668030:2194
+[   25397ms] [WARNING] [Vue warn]: Failed to resolve component: TresMeshStandardMaterial
+If this is a native custom element, make sure to exclude it from component resolution via compilerOptions.isCustomElement. 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-MYEHH3VS.js?v=70668030:2194
+[   25397ms] [WARNING] [Vue warn]: Failed to resolve component: TresMesh
+If this is a native custom element, make sure to exclude it from component resolution via compilerOptions.isCustomElement. 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-MYEHH3VS.js?v=70668030:2194
+[   26426ms] [WARNING] [Vue warn]: Failed to resolve component: TresPerspectiveCamera
+If this is a native custom element, make sure to exclude it from component resolution via compilerOptions.isCustomElement. 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-MYEHH3VS.js?v=70668030:2194
+[   26426ms] [WARNING] [Vue warn]: Failed to resolve component: TresAmbientLight
+If this is a native custom element, make sure to exclude it from component resolution via compilerOptions.isCustomElement. 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-MYEHH3VS.js?v=70668030:2194
+[   26427ms] [WARNING] [Vue warn]: Failed to resolve component: TresDirectionalLight
+If this is a native custom element, make sure to exclude it from component resolution via compilerOptions.isCustomElement. 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-MYEHH3VS.js?v=70668030:2194
+[   26428ms] [WARNING] [Vue warn]: Failed to resolve component: TresPlaneGeometry
+If this is a native custom element, make sure to exclude it from component resolution via compilerOptions.isCustomElement. 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-MYEHH3VS.js?v=70668030:2194
+[   26429ms] [WARNING] [Vue warn]: Failed to resolve component: TresMeshStandardMaterial
+If this is a native custom element, make sure to exclude it from component resolution via compilerOptions.isCustomElement. 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-MYEHH3VS.js?v=70668030:2194
+[   26429ms] [WARNING] [Vue warn]: Failed to resolve component: TresMesh
+If this is a native custom element, make sure to exclude it from component resolution via compilerOptions.isCustomElement. 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-MYEHH3VS.js?v=70668030:2194
+[   26534ms] [WARNING] [Vue warn]: provide() can only be used inside setup(). @ http://localhost:5173/node_modules/.vite/deps/chunk-MYEHH3VS.js?v=70668030:2194
+[   26640ms] [WARNING] [Vue warn]: onUnmounted is called when there is no active component instance to be associated with. Lifecycle injection APIs can only be used during execution of setup(). If you are using async setup(), make sure to register lifecycle hooks before the first await statement. @ http://localhost:5173/node_modules/.vite/deps/chunk-MYEHH3VS.js?v=70668030:2194
+[   29545ms] [WARNING] [Vue warn]: Failed to resolve component: TresPerspectiveCamera
+If this is a native custom element, make sure to exclude it from component resolution via compilerOptions.isCustomElement. 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-MYEHH3VS.js?v=70668030:2194
+[   29545ms] [WARNING] [Vue warn]: Failed to resolve component: TresAmbientLight
+If this is a native custom element, make sure to exclude it from component resolution via compilerOptions.isCustomElement. 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-MYEHH3VS.js?v=70668030:2194
+[   29546ms] [WARNING] [Vue warn]: Failed to resolve component: TresDirectionalLight
+If this is a native custom element, make sure to exclude it from component resolution via compilerOptions.isCustomElement. 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-MYEHH3VS.js?v=70668030:2194
+[   29546ms] [WARNING] [Vue warn]: Failed to resolve component: TresPlaneGeometry
+If this is a native custom element, make sure to exclude it from component resolution via compilerOptions.isCustomElement. 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-MYEHH3VS.js?v=70668030:2194
+[   29547ms] [WARNING] [Vue warn]: Failed to resolve component: TresMeshStandardMaterial
+If this is a native custom element, make sure to exclude it from component resolution via compilerOptions.isCustomElement. 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-MYEHH3VS.js?v=70668030:2194
+[   29547ms] [WARNING] [Vue warn]: Failed to resolve component: TresMesh
+If this is a native custom element, make sure to exclude it from component resolution via compilerOptions.isCustomElement. 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-MYEHH3VS.js?v=70668030:2194
+[   42267ms] [WARNING] [Vue warn]: provide() can only be used inside setup(). @ http://localhost:5173/node_modules/.vite/deps/chunk-MYEHH3VS.js?v=70668030:2194
+[   42369ms] [WARNING] [Vue warn]: onUnmounted is called when there is no active component instance to be associated with. Lifecycle injection APIs can only be used during execution of setup(). If you are using async setup(), make sure to register lifecycle hooks before the first await statement. @ http://localhost:5173/node_modules/.vite/deps/chunk-MYEHH3VS.js?v=70668030:2194

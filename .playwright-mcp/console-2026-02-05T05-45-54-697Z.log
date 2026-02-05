@@ -1,0 +1,50 @@
+[    2031ms] The requested module '/node_modules/.vite/deps/@tresjs_core.js?v=5868d8f1' does not provide an export named 'TresPlugin'
+[   10857ms] [WARNING] [Vue warn]: Failed to resolve component: TresPerspectiveCamera
+If this is a native custom element, make sure to exclude it from component resolution via compilerOptions.isCustomElement. 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-PLJPUTMH.js?v=bc9ce3a5:2200
+[   10858ms] [WARNING] [Vue warn]: Failed to resolve component: TresAmbientLight
+If this is a native custom element, make sure to exclude it from component resolution via compilerOptions.isCustomElement. 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-PLJPUTMH.js?v=bc9ce3a5:2200
+[   10859ms] [WARNING] [Vue warn]: Failed to resolve component: TresDirectionalLight
+If this is a native custom element, make sure to exclude it from component resolution via compilerOptions.isCustomElement. 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-PLJPUTMH.js?v=bc9ce3a5:2200
+[   10860ms] [WARNING] [Vue warn]: Failed to resolve component: TresPlaneGeometry
+If this is a native custom element, make sure to exclude it from component resolution via compilerOptions.isCustomElement. 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-PLJPUTMH.js?v=bc9ce3a5:2200
+[   10860ms] [WARNING] [Vue warn]: Failed to resolve component: TresMeshStandardMaterial
+If this is a native custom element, make sure to exclude it from component resolution via compilerOptions.isCustomElement. 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-PLJPUTMH.js?v=bc9ce3a5:2200
+[   10861ms] [WARNING] [Vue warn]: Failed to resolve component: TresMesh
+If this is a native custom element, make sure to exclude it from component resolution via compilerOptions.isCustomElement. 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-PLJPUTMH.js?v=bc9ce3a5:2200
+[   10862ms] [WARNING] [Vue warn]: Failed to resolve component: TresGridHelper
+If this is a native custom element, make sure to exclude it from component resolution via compilerOptions.isCustomElement. 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-PLJPUTMH.js?v=bc9ce3a5:2200
+[   10913ms] [WARNING] [Vue warn]: provide() can only be used inside setup(). @ http://localhost:5173/node_modules/.vite/deps/chunk-PLJPUTMH.js?v=bc9ce3a5:2200
+[   10924ms] [WARNING] [Vue warn]: Unhandled error during execution of mounted hook 
+  at <TresCanvas clear-color="#0f172a" shadows="" alpha=""  ... > 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-PLJPUTMH.js?v=bc9ce3a5:2200
+[   10928ms] [WARNING] [Vue warn]: Unhandled error during execution of component update 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-PLJPUTMH.js?v=bc9ce3a5:2200
+[   10929ms] TypeError: Cannot assign to read only property 'position' of object '#<GridHelper>'
+    at l (http://localhost:5173/node_modules/.vite/deps/chunk-DNN3BTYI.js?v=bc9ce3a5:32680:379)
+    at mountElement (http://localhost:5173/node_modules/.vite/deps/chunk-PLJPUTMH.js?v=bc9ce3a5:7761:11)
+    at processElement (http://localhost:5173/node_modules/.vite/deps/chunk-PLJPUTMH.js?v=bc9ce3a5:7698:7)
+    at patch (http://localhost:5173/node_modules/.vite/deps/chunk-PLJPUTMH.js?v=bc9ce3a5:7556:11)
+    at mountChildren (http://localhost:5173/node_modules/.vite/deps/chunk-PLJPUTMH.js?v=bc9ce3a5:7820:7)
+    at processFragment (http://localhost:5173/node_modules/.vite/deps/chunk-PLJPUTMH.js?v=bc9ce3a5:8002:7)
+    at patch (http://localhost:5173/node_modules/.vite/deps/chunk-PLJPUTMH.js?v=bc9ce3a5:7542:9)
+    at ReactiveEffect.componentUpdateFn [as fn] (http://localhost:5173/node_modules/.vite/deps/chunk-PLJPUTMH.js?v=bc9ce3a5:8218:11)
+    at ReactiveEffect.run (http://localhost:5173/node_modules/.vite/deps/chunk-PLJPUTMH.js?v=bc9ce3a5:511:19)
+    at setupRenderEffect (http://localhost:5173/node_modules/.vite/deps/chunk-PLJPUTMH.js?v=bc9ce3a5:8346:5)
+[   11028ms] TypeError: Cannot assign to read only property 'position' of object '#<GridHelper>'
+    at l (http://localhost:5173/node_modules/.vite/deps/chunk-DNN3BTYI.js?v=bc9ce3a5:32680:379)
+    at mountElement (http://localhost:5173/node_modules/.vite/deps/chunk-PLJPUTMH.js?v=bc9ce3a5:7761:11)
+    at processElement (http://localhost:5173/node_modules/.vite/deps/chunk-PLJPUTMH.js?v=bc9ce3a5:7698:7)
+    at patch (http://localhost:5173/node_modules/.vite/deps/chunk-PLJPUTMH.js?v=bc9ce3a5:7556:11)
+    at mountChildren (http://localhost:5173/node_modules/.vite/deps/chunk-PLJPUTMH.js?v=bc9ce3a5:7820:7)
+    at processFragment (http://localhost:5173/node_modules/.vite/deps/chunk-PLJPUTMH.js?v=bc9ce3a5:8002:7)
+    at patch (http://localhost:5173/node_modules/.vite/deps/chunk-PLJPUTMH.js?v=bc9ce3a5:7542:9)
+    at ReactiveEffect.componentUpdateFn [as fn] (http://localhost:5173/node_modules/.vite/deps/chunk-PLJPUTMH.js?v=bc9ce3a5:8218:11)
+    at ReactiveEffect.run (http://localhost:5173/node_modules/.vite/deps/chunk-PLJPUTMH.js?v=bc9ce3a5:511:19)
+    at ReactiveEffect.runIfDirty (http://localhost:5173/node_modules/.vite/deps/chunk-PLJPUTMH.js?v=bc9ce3a5:549:12)
